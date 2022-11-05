@@ -6,7 +6,7 @@ This unique home loan transfer facility helps customers avoid high applicable in
 
 If you want to settle your outstanding loan balance easily, contact Gruhfin now!  
 
-Home Loan Balance Transfer Eligibility Factors
+
 1. Age
 2. Annual and monthly income
 3. Number of Dependents
